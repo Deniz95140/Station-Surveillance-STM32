@@ -34,5 +34,5 @@ Le système surveille la température et l'humidité en temps réel, affiche les
 ## 🚀 Installation et Simulation
 Le projet a été développé et validé sur le simulateur **Wokwi**.
 
-1. **Lien de simulation** : [INSÈRE TON LIEN WOKWI ICI]
+1. **Lien de simulation** : (https://wokwi.com/projects/457432148897690625)](https://wokwi.com/projects/457432148897690625)
 2. **Déploiement** : Le code source est disponible dans le fichier `sketch.ino`. Le schéma de câblage est consultable via `diagram.json` ou la capture d'écran jointe.
