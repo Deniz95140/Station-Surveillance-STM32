@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "author": "Anonymous maker",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-st-nucleo-c031c6",
+      "id": "nucleo",
+      "top": -85.57,
+      "left": 402.22,
+      "attrs": {}
+    },
+    { "type": "wokwi-dht22", "id": "dht1", "top": -191.7, "left": 263.4, "attrs": {} },
+    {
+      "type": "wokwi-lcd1602",
+      "id": "lcd1",
+      "top": 92.8,
+      "left": 744.8,
+      "attrs": { "pins": "i2c" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -214.8,
+      "left": 579.8,
+      "attrs": { "color": "red" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": -214.8,
+      "left": 627.8,
+      "attrs": { "color": "blue" }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": -266.4,
+      "left": 462.6,
+      "attrs": { "volume": "0.1" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": -100.8,
+      "left": 345.05,
+      "rotate": 90,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": -111.25,
+      "left": 662.4,
+      "attrs": { "value": "220" }
+    }
+  ],
+  "connections": [
+    [ "$serialMonitor:TX", "nucleo:PA3", "", [] ],
+    [ "$serialMonitor:RX", "nucleo:PA2", "", [] ],
+    [ "dht1:SDA", "nucleo:PA0", "green", [ "v0" ] ],
+    [ "dht1:VCC", "nucleo:3V3.1", "red", [ "v0" ] ],
+    [ "dht1:GND", "nucleo:GND.5", "black", [ "v0" ] ],
+    [ "lcd1:GND", "nucleo:GND.6", "black", [ "h0" ] ],
+    [ "lcd1:VCC", "nucleo:5V.2", "red", [ "h0" ] ],
+    [ "nucleo:PB9", "lcd1:SDA", "green", [ "h0" ] ],
+    [ "lcd1:SCL", "nucleo:PB8", "green", [ "h0" ] ],
+    [ "led1:A", "nucleo:PA1", "green", [ "v0" ] ],
+    [ "led1:C", "r1:1", "green", [ "v0" ] ],
+    [ "r1:2", "nucleo:GND.2", "green", [ "h0" ] ],
+    [ "led2:A", "nucleo:PA4", "green", [ "v0" ] ],
+    [ "led2:C", "r2:1", "green", [ "v0" ] ],
+    [ "r2:2", "nucleo:GND.9", "green", [ "v0" ] ],
+    [ "bz1:1", "nucleo:PB0.2", "green", [ "v0" ] ],
+    [ "bz1:2", "nucleo:GND.6", "green", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
