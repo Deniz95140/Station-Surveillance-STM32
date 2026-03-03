@@ -3,6 +3,8 @@
 ## 📌 Présentation du Projet
 Ce projet consiste en la conception d'un système de monitoring industriel basé sur l'architecture **ARM Cortex-M0+**. Contrairement aux systèmes classiques, ce dispositif est optimisé pour la gestion de ressources limitées (32 Ko de Flash) et utilise des bus de communication professionnels pour minimiser l'encombrement matériel.
 
+<img width="1278" height="772" alt="Capture d&#39;écran 2026-03-03 020434" src="https://github.com/user-attachments/assets/4f38d26e-01a6-4a64-b634-b74718324a83" />
+
 Le système surveille la température et l'humidité en temps réel, affiche les données sur un écran LCD via le protocole I2C et déclenche des alertes visuelles et sonores en cas de dépassement de seuils critiques.
 
 ## 🛠️ Spécifications Techniques
